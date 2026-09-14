@@ -42,4 +42,5 @@ Puede hacer clic en cualquier sección para profundizar
 Visualización de la app
 
  
-[mockups_finanzas_completo.html](https://github.com/user-attachments/files/32175362/mockups_finanzas_completo.html)
+[mockups_finanzas.html](https://github.com/user-attachments/files/32175389/mockups_finanzas.html)
+
