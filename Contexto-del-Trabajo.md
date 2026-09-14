@@ -1,4 +1,4 @@
-roblemática:
+Problemática:
 
 Los usuarios tienen dificultades para mantener un control eficiente de sus finanzas personales. Existen múltiples cuentas bancarias y fuentes de ingresos, pero no hay un lugar centralizado que permita:
 
