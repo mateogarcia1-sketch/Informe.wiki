@@ -38,3 +38,8 @@ Se muestra automáticamente el dashboard
 Puede ver resumen de finanzas del período actual
 Puede cambiar el período de visualización
 Puede hacer clic en cualquier sección para profundizar
+
+Visualización de la app
+
+ 
+[mockups_finanzas_completo.html](https://github.com/user-attachments/files/32175362/mockups_finanzas_completo.html)
