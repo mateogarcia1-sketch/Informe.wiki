@@ -2,6 +2,7 @@
 
 Finanzas App registra gastos e ingresos, calcula saldos y muestra reportes y alertas de presupuesto. El asistente en español funciona en la web y en un chat privado de Telegram. Los dos canales consultan la misma cuenta y guardan los movimientos en la misma base SQL.
 
+- [Bot de Telegram](https://t.me/FinanzasInformeBot)
 - [Finanzas App en Render](https://informe-finanzas-app.onrender.com/)
 - [Diapositivas de presentación](https://github.com/mateogarcia1-sketch/Informe/blob/main/docs/presentacion.pptx)
 - [Arquitectura](Arquitectura)
